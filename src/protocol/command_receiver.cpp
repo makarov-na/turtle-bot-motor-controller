@@ -21,12 +21,23 @@ bool CommandReceiver::poll(uint32_t now, Command &out) {
   while (serial_->available() > 0) {
     char c = (char)serial_->read();
     if (c == '\n' || c == '\r') {
-      bool valid =
-          cmdLen_ > 0 && !cmdOverflow_ && parseCommand_(cmdBuf_, now, out);
+      // Терминируем строку перед разбором: parseCommand_ использует
+      // strtok_r/strtod и проверяет *endV != '\0', то есть ждёт настоящую
+      // C-строку. Без '\0' парсер читал бы остаток предыдущей, более длинной
+      // строки и молча отбрасывал валидную новую. Байт под терминатор всегда
+      // свободен: запись идёт только при cmdLen_ < kBufSize - 1.
+      bool valid = false;
+      if (cmdLen_ > 0 && !cmdOverflow_) {
+        cmdBuf_[cmdLen_] = '\0';
+        valid = parseCommand_(cmdBuf_, now, out);
+      }
       // Сбрасываем буфер и признак переполнения в любом случае: длинная
       // битая строка не должна навсегда залипать в парсере.
       cmdLen_ = 0;
       cmdOverflow_ = false;
+      // Обнуляем начало буфера, чтобы инвариант «за пределами cmdLen_ нет
+      // значимых байт» был явным и не зависел от порядка вызовов.
+      cmdBuf_[0] = '\0';
       if (valid) {
         return true;
       }
