@@ -2858,9 +2858,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "L298N: Vs = 12 В (моторы), \nVss = 5 В (логика)"
+	(text "Vs = 12 В (моторы)\nVss = 5 В (логика)"
 		(exclude_from_sim no)
-		(at 177.292 120.396 0)
+		(at 174.752 120.142 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2923,6 +2923,16 @@
 			(justify left bottom)
 		)
 		(uuid "8e244aa1-ac6d-48b0-8fd1-a3d73265a22a")
+	)
+	(text "H1"
+		(exclude_from_sim no)
+		(at 277.368 188.214 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e777d8fe-6335-41ca-8c60-a32f73683d25")
 	)
 	(text "При прошивке Arduino по USB \nотключить HC-06: \nзагрузчик занимает D0/D1"
 		(exclude_from_sim no)
@@ -4737,7 +4747,7 @@
 			)
 		)
 		(property "Value" "левый"
-			(at 276.86 162.56 0)
+			(at 276.86 162.052 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4812,9 +4822,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "711e56a7-5597-4ca9-9967-f7cd961dd2a9")
-		(property "Reference" "U2"
-			(at 204.47 81.28 0)
-			(hide yes)
+		(property "Reference" "L2"
+			(at 204.724 84.836 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4907,7 +4916,7 @@
 		(instances
 			(project "motor-controller"
 				(path "/1b06d470-41e5-4942-8db7-73c249cbb703"
-					(reference "U2")
+					(reference "L2")
 					(unit 1)
 				)
 			)
@@ -4925,7 +4934,7 @@
 		(dnp no)
 		(uuid "747b9dd8-d870-483d-ab8e-dcb40723014e")
 		(property "Reference" "PS1"
-			(at 290.83 207.01 0)
+			(at 267.97 201.422 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4936,7 +4945,7 @@
 			)
 		)
 		(property "Value" "Cedar 10A"
-			(at 290.83 209.55 0)
+			(at 272.542 211.328 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5091,9 +5100,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85f7fbbc-6272-4472-9206-e58d57259e19")
-		(property "Reference" "M1(левый)"
-			(at 127 97.79 0)
-			(hide yes)
+		(property "Reference" "M1"
+			(at 127.508 98.298 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5103,8 +5111,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "M1 левый"
-			(at 129.794 101.092 0)
+		(property "Value" "левый"
+			(at 127.762 103.886 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5156,7 +5164,7 @@
 		(instances
 			(project "motor-controller"
 				(path "/1b06d470-41e5-4942-8db7-73c249cbb703"
-					(reference "M1(левый)")
+					(reference "M1")
 					(unit 1)
 				)
 			)
@@ -5332,7 +5340,7 @@
 		(dnp no)
 		(uuid "8dd1fe26-e591-43da-81d0-f91e62a57851")
 		(property "Reference" "ENC1"
-			(at 295.91 144.78 0)
+			(at 295.91 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5343,7 +5351,7 @@
 			)
 		)
 		(property "Value" "правый"
-			(at 295.91 147.13 0)
+			(at 296.164 156.718 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5688,9 +5696,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a630ab56-ddab-4939-b520-db25b2e1fe40")
-		(property "Reference" "M3"
-			(at 177.8 85.09 0)
-			(hide yes)
+		(property "Reference" "H1"
+			(at 178.054 85.598 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5701,7 +5708,7 @@
 			)
 		)
 		(property "Value" "HC-06"
-			(at 182.372 96.012 0)
+			(at 181.61 96.012 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5762,7 +5769,7 @@
 		(instances
 			(project "motor-controller"
 				(path "/1b06d470-41e5-4942-8db7-73c249cbb703"
-					(reference "M3")
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -6101,7 +6108,7 @@
 			)
 		)
 		(property "Value" "Arduino Nano"
-			(at 238.252 146.812 0)
+			(at 238.506 147.066 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6248,9 +6255,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc136411-7861-4863-9cdb-a6ac9adcd086")
-		(property "Reference" "M2(правый)"
+		(property "Reference" "M2"
 			(at 127 72.39 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6260,8 +6266,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "M2 правый"
-			(at 129.286 75.946 0)
+		(property "Value" "правый"
+			(at 127.508 78.994 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6313,7 +6319,7 @@
 		(instances
 			(project "motor-controller"
 				(path "/1b06d470-41e5-4942-8db7-73c249cbb703"
-					(reference "M2(правый)")
+					(reference "M2")
 					(unit 1)
 				)
 			)
