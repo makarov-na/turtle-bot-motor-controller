@@ -1,48 +1,44 @@
 <mxfile host="65bd71144e">
     <diagram id="ARCH1" name="Компоненты">
-        <mxGraphModel dx="1252" dy="1736" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="800" math="0" shadow="0">
+        <mxGraphModel dx="1052" dy="786" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="800" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
                 <mxCell id="bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=none;pointerEvents=0;" value="" vertex="1">
-                    <mxGeometry height="750" width="1200" x="250" y="-40" as="geometry"/>
+                    <mxGeometry height="600" width="950" x="290" y="80" as="geometry"/>
                 </mxCell>
-                <mxCell id="frame_main" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=right;verticalAlign=top;fontSize=12;fillColor=#ffffff;strokeColor=#CCCCCC;dashed=1;strokeWidth=3;dashPattern=3 3;spacingRight=12;spacingTop=8;" value="Главный блок" vertex="1">
-                    <mxGeometry height="230" width="1100" x="300" y="10" as="geometry"/>
+                <mxCell id="frame_main" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=right;verticalAlign=top;fontSize=12;fillColor=#ffffff;strokeColor=#CCCCCC;dashed=1;strokeWidth=3;dashPattern=3 3;spacingRight=12;spacingTop=8;fontStyle=1" value="Главный блок" vertex="1">
+                    <mxGeometry height="200" width="910" x="310" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="frame" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=right;verticalAlign=top;fontSize=12;fillColor=#ffffff;strokeColor=#CCCCCC;dashed=1;strokeWidth=3;dashPattern=3 3;spacingRight=12;spacingTop=8;" value="Блок управления приводом" vertex="1">
-                    <mxGeometry height="410" width="1100" x="300" y="250" as="geometry"/>
+                <mxCell id="frame" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=right;verticalAlign=top;fontSize=12;fillColor=#ffffff;strokeColor=#CCCCCC;dashed=1;strokeWidth=3;dashPattern=3 3;spacingRight=12;spacingTop=8;fontStyle=1" value="Блок управления приводом" vertex="1">
+                    <mxGeometry height="350" width="910" x="310" y="310" as="geometry"/>
                 </mxCell>
                 <mxCell id="pc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=3;" value="&lt;b&gt;Пульт (ПК/SBC)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;источник команд,&lt;br&gt;приёмник телеметрии&lt;/font&gt;" vertex="1">
-                    <mxGeometry height="95" width="170" x="340" y="55" as="geometry"/>
+                    <mxGeometry height="95" width="170" x="687" y="125" as="geometry"/>
                 </mxCell>
                 <mxCell id="bt" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;dashed=1;strokeWidth=3;" value="&lt;b&gt;Модуль Bluetooth&lt;/b&gt;" vertex="1">
-                    <mxGeometry height="70" width="190" x="330" y="375" as="geometry"/>
+                    <mxGeometry height="70" width="190" x="336" y="376" as="geometry"/>
                 </mxCell>
                 <mxCell id="ctrl" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=3;" value="&lt;b&gt;Контроллер&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;принимает команды,&lt;br&gt;замыкает контуры скорости,&lt;br&gt;отдаёт телеметрию&lt;/font&gt;" vertex="1">
-                    <mxGeometry height="120" width="210" x="700" y="350" as="geometry"/>
+                    <mxGeometry height="120" width="210" x="667" y="351" as="geometry"/>
                 </mxCell>
                 <mxCell id="drv" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=3;" value="&lt;b&gt;Драйвер моторов&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;H-мост: ШИМ,&lt;br&gt;направление, торможение&lt;/font&gt;" vertex="1">
-                    <mxGeometry height="100" width="180" x="1130" y="360" as="geometry"/>
+                    <mxGeometry height="100" width="180" x="1016" y="361" as="geometry"/>
                 </mxCell>
                 <mxCell id="mot" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=3;" value="&lt;b&gt;Моторы&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;два колеса,&lt;br&gt;вращение в обе стороны&lt;/font&gt;" vertex="1">
-                    <mxGeometry height="90" width="180" x="1130" y="540" as="geometry"/>
+                    <mxGeometry height="90" width="180" x="1016" y="541" as="geometry"/>
                 </mxCell>
                 <mxCell id="enc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=3;" value="&lt;b&gt;Энкодеры моторов&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;квадратурные A/B&lt;br&gt;на валу каждого мотора&lt;/font&gt;" vertex="1">
-                    <mxGeometry height="90" width="210" x="700" y="540" as="geometry"/>
+                    <mxGeometry height="90" width="210" x="667" y="541" as="geometry"/>
                 </mxCell>
-                <mxCell id="e_radio" edge="1" parent="1" source="pc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;startFill=1;endArrow=block;endFill=1;dashed=1;dashPattern=1 3;strokeWidth=3;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="bt" value="">
+                <mxCell id="e_radio" edge="1" parent="1" source="pc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;startFill=1;endArrow=block;endFill=1;dashed=1;dashPattern=1 3;strokeWidth=3;strokeColor=#000000;exitX=0;exitY=0.5;entryX=0.5;entryY=0;exitDx=0;exitDy=0;" target="bt" value="">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="e_uart" edge="1" parent="1" source="bt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;startFill=1;endArrow=block;endFill=1;dashed=1;dashPattern=1 3;strokeWidth=3;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="ctrl" value="">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="e_usb" edge="1" parent="1" source="pc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;startFill=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" target="ctrl" value="">
-                    <mxGeometry relative="1" as="geometry">
-                        <Array as="points">
-                            <mxPoint x="805" y="102"/>
-                        </Array>
-                    </mxGeometry>
+                <mxCell id="e_usb" edge="1" parent="1" source="pc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;startFill=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;" target="ctrl" value="">
+                    <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="e_pwm" edge="1" parent="1" source="ctrl" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="drv" value="">
                     <mxGeometry relative="1" as="geometry"/>
@@ -56,26 +52,26 @@
                 <mxCell id="e_enc" edge="1" parent="1" source="enc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#000000;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ctrl" value="">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="l_radio" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#000000;fillColor=#ffffff;strokeColor=none;spacingLeft=2;spacingRight=2;" value="UART по радиоканалу:&lt;br&gt;команды, телеметрия&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;опция для отладки без SBC&lt;/font&gt;" vertex="1">
-                    <mxGeometry height="56" width="230" x="445" y="158" as="geometry"/>
+                <mxCell id="l_radio" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#000000;fillColor=#ffffff;strokeColor=none;spacingLeft=2;spacingRight=2;" value="UART по Bluetooth:&lt;br&gt;команды, телеметрия&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;опция для отладки без SBC&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="56" width="230" x="441" y="234" as="geometry"/>
                 </mxCell>
-                <mxCell id="l_uart" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#000000;fillColor=#ffffff;strokeColor=none;spacingLeft=2;spacingRight=2;" value="UART по Bluetooth:&lt;br&gt;команды, телеметрия" vertex="1">
-                    <mxGeometry height="38" width="166" x="528" y="356" as="geometry"/>
+                <mxCell id="l_uart" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#000000;fillColor=#ffffff;strokeColor=none;spacingLeft=2;spacingRight=2;fontStyle=0" value="UART физический:&lt;br&gt;команды, телеметрия" vertex="1">
+                    <mxGeometry height="38" width="122" x="540" y="361" as="geometry"/>
                 </mxCell>
-                <mxCell id="l_usb" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#000000;fillColor=#ffffff;strokeColor=none;spacingLeft=2;spacingRight=2;" value="UART по USB-кабелю: команды, телеметрия, прошивка&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;финальный вариант связи с ПК/SBC&lt;/font&gt;" vertex="1">
-                    <mxGeometry height="38" width="340" x="530" y="62" as="geometry"/>
+                <mxCell id="l_usb" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#000000;fillColor=#ffffff;strokeColor=none;spacingLeft=2;spacingRight=2;" value="UART по USB-кабелю:&amp;nbsp;&lt;div&gt;команды, телеметрия, прошивка&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;финальный вариант связи с ПК/SBC&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="40" width="224" x="788" y="242" as="geometry"/>
                 </mxCell>
-                <mxCell id="l_pwm" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;fillColor=#ffffff;strokeColor=none;spacingLeft=2;spacingRight=2;" value="ШИМ и направление:&lt;br&gt;заданная скорость,&lt;br&gt;торможение, выбег" vertex="1">
-                    <mxGeometry height="50" width="190" x="925" y="342" as="geometry"/>
+                <mxCell id="l_pwm" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#000000;fillColor=#ffffff;strokeColor=none;spacingLeft=2;spacingRight=2;" value="ШИМ и направление:&lt;br&gt;заданная скорость,&lt;br&gt;торможение, выбег" vertex="1">
+                    <mxGeometry height="50" width="122" x="890" y="343" as="geometry"/>
                 </mxCell>
-                <mxCell id="l_power" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#000000;fillColor=#ffffff;strokeColor=none;spacingLeft=2;spacingRight=2;" value="силовой ток:&lt;br&gt;вращение колёс" vertex="1">
-                    <mxGeometry height="40" width="140" x="1230" y="470" as="geometry"/>
+                <mxCell id="l_power" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#000000;fillColor=#ffffff;strokeColor=none;spacingLeft=2;spacingRight=2;" value="Силовой ток:&lt;br&gt;вращение колёс" vertex="1">
+                    <mxGeometry height="40" width="94" x="1116" y="471" as="geometry"/>
                 </mxCell>
-                <mxCell id="l_shaft" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;fillColor=#ffffff;strokeColor=none;spacingLeft=2;spacingRight=2;" value="механическая связь:&lt;br&gt;вал мотора вращает энкодер" vertex="1">
-                    <mxGeometry height="40" width="190" x="920" y="592" as="geometry"/>
+                <mxCell id="l_shaft" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#000000;fillColor=#ffffff;strokeColor=none;spacingLeft=2;spacingRight=2;" value="Механическая связь:&lt;br&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));&quot;&gt;энкодер&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));&quot;&gt;вращается&amp;nbsp;&lt;/span&gt;&lt;div&gt;валом мотора&amp;nbsp;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="56" width="110" x="890" y="591" as="geometry"/>
                 </mxCell>
-                <mxCell id="l_enc" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#000000;fillColor=#ffffff;strokeColor=none;spacingLeft=2;spacingRight=2;" value="импульсы A/B:&lt;br&gt;фактическая скорость&lt;br&gt;и направление" vertex="1">
-                    <mxGeometry height="50" width="190" x="815" y="472" as="geometry"/>
+                <mxCell id="l_enc" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#000000;fillColor=#ffffff;strokeColor=none;spacingLeft=2;spacingRight=2;" value="Импульсы A/B:&lt;br&gt;фактическая скорость&lt;br&gt;и направление" vertex="1">
+                    <mxGeometry height="50" width="122" x="789" y="481" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
