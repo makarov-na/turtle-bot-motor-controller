@@ -2924,16 +2924,6 @@
 		)
 		(uuid "8e244aa1-ac6d-48b0-8fd1-a3d73265a22a")
 	)
-	(text "H1"
-		(exclude_from_sim no)
-		(at 277.368 188.214 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "e777d8fe-6335-41ca-8c60-a32f73683d25")
-	)
 	(text "При прошивке Arduino по USB \nотключить HC-06: \nзагрузчик занимает D0/D1"
 		(exclude_from_sim no)
 		(at 229.362 106.68 0)
