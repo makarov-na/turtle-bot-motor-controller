@@ -4814,6 +4814,7 @@
 		(uuid "711e56a7-5597-4ca9-9967-f7cd961dd2a9")
 		(property "Reference" "U2"
 			(at 204.47 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4824,7 +4825,7 @@
 			)
 		)
 		(property "Value" "LLC 5↔3.3 В"
-			(at 204.47 83.82 0)
+			(at 206.248 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5689,6 +5690,7 @@
 		(uuid "a630ab56-ddab-4939-b520-db25b2e1fe40")
 		(property "Reference" "M3"
 			(at 177.8 85.09 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5699,7 +5701,7 @@
 			)
 		)
 		(property "Value" "HC-06"
-			(at 177.8 82.55 0)
+			(at 182.372 96.012 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
